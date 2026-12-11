@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dekan",
+    "tier": 1,
+    "role": "Dekan",
+    "name": "Dr. Ir. Raziq Hasan, M.T.Ars.",
+    "photo": ""
+  },
+  {
+    "id": "wadek-1",
+    "tier": 2,
+    "role": "Wakil Dekan I",
+    "name": "Dr. Ir. Andi Tenrisukki Tenriajeng, M.T.",
+    "photo": ""
+  },
+  {
+    "id": "wadek-2",
+    "tier": 2,
+    "role": "Wakil Dekan II",
+    "name": "Betty Suswati, S.Kom., M.M.SI.",
+    "photo": ""
+  },
+  {
+    "id": "wadek-3",
+    "tier": 2,
+    "role": "Wakil Dekan III",
+    "name": "Dr. X Furuhitho, S.T., M.T.",
+    "photo": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "teknik-arsitektur",
+    "title": "Teknik Arsitektur",
+    "degree": "",
+    "icon": "compass",
+    "image": "",
+    "summary": "Program studi yang mempelajari desain semua sistem bangunan meliputi sistem mekanik, penerangan dan struktur bangunan dengan multidisiplin keilmuan yang diambil dari teknik sipil, listrik dan mesin.",
+    "url": "https://ftsp.gunadarma.ac.id/arsitektur/",
+    "order": 1
+  },
+  {
+    "id": "teknik-sipil",
+    "title": "Teknik Sipil",
+    "degree": "",
+    "icon": "building",
+    "image": "",
+    "summary": "Cabang keteknikan yang mempelajari tentang bagaimana merancang, membangun, merenovasi tidak hanya gedung dan infrastruktur, tetapi juga mencakup lingkungan untuk kemaslahatan hidup manusia.",
+    "url": "https://ftsp.gunadarma.ac.id/sipil/",
+    "order": 2
+  },
+  {
+    "id": "desain-interior",
+    "title": "Desain Interior",
+    "degree": "",
+    "icon": "layers",
+    "image": "",
+    "summary": "Bidang ilmu desain yang mempelajari dan mengimplementasikan konsep desain pada ruang dalam (interior) berbasis fungsi, ergonomi, ekonomi, sosial, budaya, teknologi, material, trend dan gaya hidup.",
+    "url": "https://ftsp.gunadarma.ac.id/desaininterior/",
+    "order": 3
+  }
+]
